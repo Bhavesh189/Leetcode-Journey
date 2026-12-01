@@ -1,30 +1,28 @@
 class Solution {
 public:
     void nextPermutation(vector<int>& nums) {
-        int p = -1;
         int n = nums.size();
+
+        int idx = -1;
 
         for(int i = n-2; i >= 0; i--) {
             if(nums[i] < nums[i+1]) {
-                p = i;
+                idx = i;
                 break;
             }
         }
 
-        if(p == -1) {
+        if(idx == -1) {
             reverse(nums.begin(), nums.end());
             return;
         }
 
-        int mi = INT_MAX, idx = -1;
-
         for(int i = n-1; i >= 0; i--) {
-            if(nums[i] > nums[p]) {
-                swap(nums[i], nums[p]);
-                break;
+            if(nums[i] > nums[idx]) {
+                swap(nums[i], nums[idx]);
+                reverse(nums.begin()+idx+1, nums.end());
+                return;
             }
         }
-
-        reverse(nums.begin()+p+1, nums.end());
     }
 };
