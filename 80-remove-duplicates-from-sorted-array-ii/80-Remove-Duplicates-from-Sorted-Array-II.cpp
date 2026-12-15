@@ -1,0 +1,15 @@
+class Solution {
+public:
+    int removeDuplicates(vector<int>& nums) {
+        int n = nums.size();
+        int k = 2;
+
+        if(n<= k) return n;
+
+        for(int i = 2; i < n; i++) {
+            if(nums[i]!=nums[k-2]) swap(nums[i], nums[k++]);
+        }
+
+        return k;
+    }
+};
