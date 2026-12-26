@@ -2,7 +2,7 @@
 
 🟢 **Easy** &nbsp;|&nbsp; [View on LeetCode](https://leetcode.com/problems/valid-parentheses/)
 
-**Topics:** String, Stack
+**Topics:** String, Stack, Bracket Sequences
 
 ---
 
@@ -68,4 +68,4 @@
 
 ---
 
-**My Solution:** [20-Valid-Parentheses.cpp](./20-Valid-Parentheses.cpp)
+**My Solution:** [20-Valid-Parentheses.java](./20-Valid-Parentheses.java)
