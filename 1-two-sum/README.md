@@ -58,4 +58,4 @@
 
 ---
 
-**My Solution:** [1-Two-Sum.cpp](./1-Two-Sum.cpp)
+**My Solution:** [1-Two-Sum.java](./1-Two-Sum.java)
