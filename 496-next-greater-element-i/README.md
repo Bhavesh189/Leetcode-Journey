@@ -51,4 +51,4 @@
 
 ---
 
-**My Solution:** [496-Next-Greater-Element-I.cpp](./496-Next-Greater-Element-I.cpp)
+**My Solution:** [496-Next-Greater-Element-I.java](./496-Next-Greater-Element-I.java)
